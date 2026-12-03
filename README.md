@@ -30,7 +30,6 @@ The database consists of 6 relational tables:
 *(Note: I designed this ERD using Lucidchart and translated it into SQL DDL scripts).*
 
 ## 💡 Key Insights
-## 💡 Key Insights
 Churn rate is calculated as churn records ÷ total subscriptions (4 of 8), which includes one subscription that was later reactivated; counting only currently cancelled subscriptions, it is 37.5%.
 - **Overall Churn Rate:** 50% (4 of 8 subscriptions).
 - **Payment Issues:** Both subscriptions with Failed payments churned (100%), and 1 of 2 with Late payments churned (50%).
